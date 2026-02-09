@@ -1,0 +1,51 @@
+category,amount,description,date
+rent,2500.00,Monthly office rent,2025-01-01
+utilities,350.00,Electricity and water,2025-01-05
+marketing,1200.00,Facebook Ads Campaign,2025-01-08
+shipping,450.00,Carrier bulk payment,2025-01-10
+payroll,8500.00,Staff salaries,2025-01-15
+supplies,280.00,Packaging materials,2025-01-18
+software,199.00,Analytics subscription,2025-01-20
+marketing,800.00,Instagram promotion,2025-01-22
+shipping,380.00,International shipping batch,2025-01-25
+other,150.00,Office maintenance,2025-01-28
+rent,2500.00,Monthly office rent,2025-02-01
+utilities,320.00,Electricity and water,2025-02-05
+marketing,1500.00,Google Ads Campaign,2025-02-08
+shipping,520.00,Carrier bulk payment,2025-02-10
+payroll,8500.00,Staff salaries,2025-02-15
+supplies,350.00,Packaging materials,2025-02-18
+software,99.00,Email service,2025-02-20
+marketing,600.00,TikTok ads,2025-02-22
+shipping,410.00,Express shipping batch,2025-02-25
+other,200.00,Equipment repair,2025-02-28
+rent,2500.00,Monthly office rent,2025-03-01
+utilities,380.00,Electricity and water,2025-03-05
+marketing,1800.00,Spring sale campaign,2025-03-08
+shipping,490.00,Carrier bulk payment,2025-03-10
+payroll,8500.00,Staff salaries,2025-03-15
+supplies,420.00,Premium packaging,2025-03-18
+software,149.00,CRM subscription,2025-03-20
+marketing,950.00,Influencer partnership,2025-03-22
+shipping,360.00,Local delivery batch,2025-03-25
+other,175.00,Office supplies,2025-03-28
+rent,2500.00,Monthly office rent,2025-04-01
+utilities,340.00,Electricity and water,2025-04-05
+marketing,2000.00,Easter promotion,2025-04-08
+shipping,550.00,Carrier bulk payment,2025-04-10
+payroll,8750.00,Staff salaries + bonus,2025-04-15
+supplies,300.00,Packaging materials,2025-04-18
+software,249.00,Inventory management,2025-04-20
+marketing,700.00,Email marketing,2025-04-22
+shipping,420.00,Priority shipping batch,2025-04-25
+other,125.00,Cleaning services,2025-04-28
+rent,2500.00,Monthly office rent,2025-05-01
+utilities,310.00,Electricity and water,2025-05-05
+marketing,1600.00,Summer prep campaign,2025-05-08
+shipping,480.00,Carrier bulk payment,2025-05-10
+payroll,8500.00,Staff salaries,2025-05-15
+supplies,380.00,Eco packaging,2025-05-18
+software,179.00,Shipping software,2025-05-20
+marketing,850.00,Social media boost,2025-05-22
+shipping,390.00,Standard shipping batch,2025-05-25
+other,220.00,Security deposit,2025-05-28

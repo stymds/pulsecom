@@ -1,0 +1,51 @@
+category_slug,name,slug,description,base_price,cost_price,sku,is_active
+electronics,Wireless Earbuds Pro,wireless-earbuds-pro,Premium wireless earbuds with noise cancellation,79.99,35.00,WEP-001,true
+electronics,Smart Watch Elite,smart-watch-elite,Advanced fitness tracking smartwatch,199.99,85.00,SWE-001,true
+electronics,Bluetooth Speaker,bluetooth-speaker,Portable waterproof speaker,49.99,22.00,BTS-001,true
+electronics,USB-C Hub,usb-c-hub,7-in-1 USB-C multiport adapter,39.99,15.00,UCH-001,true
+electronics,Wireless Charging Pad,wireless-charging-pad,Fast wireless charger for all devices,29.99,12.00,WCP-001,true
+clothing,Premium Cotton Tee,premium-cotton-tee,Soft 100% organic cotton t-shirt,34.99,12.00,PCT-001,true
+clothing,Denim Jacket Classic,denim-jacket-classic,Timeless denim jacket,89.99,40.00,DJC-001,true
+clothing,Athletic Joggers,athletic-joggers,Comfortable performance joggers,54.99,22.00,AJG-001,true
+clothing,Wool Blend Sweater,wool-blend-sweater,Cozy winter sweater,74.99,32.00,WBS-001,true
+clothing,Leather Belt Premium,leather-belt-premium,Genuine leather belt,44.99,18.00,LBP-001,true
+home-garden,Ceramic Plant Pot,ceramic-plant-pot,Handcrafted decorative pot,24.99,10.00,CPP-001,true
+home-garden,LED Desk Lamp,led-desk-lamp,Adjustable modern desk lamp,59.99,25.00,LDL-001,true
+home-garden,Throw Pillow Set,throw-pillow-set,Set of 2 decorative pillows,39.99,16.00,TPS-001,true
+home-garden,Wall Art Canvas,wall-art-canvas,Modern abstract canvas print,79.99,30.00,WAC-001,true
+home-garden,Scented Candle Set,scented-candle-set,Luxury aromatherapy candles,34.99,14.00,SCS-001,true
+sports-outdoors,Yoga Mat Pro,yoga-mat-pro,Non-slip premium yoga mat,44.99,18.00,YMP-001,true
+sports-outdoors,Resistance Bands Set,resistance-bands-set,5-piece exercise band set,29.99,10.00,RBS-001,true
+sports-outdoors,Water Bottle Insulated,water-bottle-insulated,32oz stainless steel bottle,24.99,8.00,WBI-001,true
+sports-outdoors,Running Shoes Elite,running-shoes-elite,Lightweight performance runners,129.99,55.00,RSE-001,true
+sports-outdoors,Camping Tent 4P,camping-tent-4p,4-person waterproof tent,199.99,85.00,CT4-001,true
+beauty-health,Face Serum Vitamin C,face-serum-vitamin-c,Brightening vitamin C serum,39.99,15.00,FSV-001,true
+beauty-health,Hair Care Set,hair-care-set,Shampoo and conditioner duo,29.99,12.00,HCS-001,true
+beauty-health,Sunscreen SPF50,sunscreen-spf50,Broad spectrum protection,19.99,7.00,SSP-001,true
+beauty-health,Essential Oils Kit,essential-oils-kit,6-piece aromatherapy oils,44.99,18.00,EOK-001,true
+beauty-health,Electric Toothbrush,electric-toothbrush,Sonic cleaning toothbrush,69.99,28.00,ETB-001,true
+books-media,Bestseller Novel,bestseller-novel,Latest fiction bestseller,24.99,10.00,BSN-001,true
+books-media,Cookbook Gourmet,cookbook-gourmet,Professional chef recipes,34.99,14.00,CBG-001,true
+books-media,Vinyl Record Classic,vinyl-record-classic,Classic album on vinyl,29.99,12.00,VRC-001,true
+books-media,E-Reader Case,e-reader-case,Premium leather case,19.99,7.00,ERC-001,true
+books-media,Audiobook Subscription,audiobook-subscription,Monthly audiobook credit,14.99,8.00,ABS-001,true
+toys-games,Board Game Strategy,board-game-strategy,Complex strategy board game,49.99,20.00,BGS-001,true
+toys-games,Building Blocks Set,building-blocks-set,500-piece creative blocks,39.99,15.00,BBS-001,true
+toys-games,RC Car Racing,rc-car-racing,High-speed remote car,79.99,35.00,RCR-001,true
+toys-games,Puzzle 1000pc,puzzle-1000pc,Scenic 1000-piece puzzle,19.99,7.00,PZL-001,true
+toys-games,Plush Toy Deluxe,plush-toy-deluxe,Soft collectible plush,29.99,10.00,PTD-001,true
+food-beverages,Coffee Beans Premium,coffee-beans-premium,Single origin arabica,24.99,10.00,CBP-001,true
+food-beverages,Tea Collection Box,tea-collection-box,Assorted premium teas,34.99,14.00,TCB-001,true
+food-beverages,Chocolate Gift Set,chocolate-gift-set,Artisan chocolate selection,44.99,18.00,CGS-001,true
+food-beverages,Olive Oil Extra Virgin,olive-oil-extra-virgin,Italian EVOO 500ml,29.99,12.00,OEV-001,true
+food-beverages,Spice Rack Complete,spice-rack-complete,20-spice gourmet set,59.99,25.00,SRC-001,true
+office-supplies,Notebook Premium,notebook-premium,Leather-bound journal,24.99,9.00,NBP-001,true
+office-supplies,Pen Set Executive,pen-set-executive,Luxury pen collection,49.99,20.00,PSE-001,true
+office-supplies,Desk Organizer,desk-organizer,Bamboo desktop organizer,34.99,14.00,DOG-001,true
+office-supplies,Monitor Stand,monitor-stand,Adjustable aluminum stand,59.99,25.00,MST-001,true
+office-supplies,Ergonomic Mouse,ergonomic-mouse,Wireless vertical mouse,44.99,18.00,EGM-001,true
+automotive,Car Phone Mount,car-phone-mount,Magnetic dashboard mount,19.99,7.00,CPM-001,true
+automotive,Dash Cam HD,dash-cam-hd,1080p front and rear camera,99.99,42.00,DCH-001,true
+automotive,Car Vacuum Portable,car-vacuum-portable,Cordless car cleaner,49.99,20.00,CVP-001,true
+automotive,Seat Covers Set,seat-covers-set,Universal fit covers,79.99,35.00,SCS-002,true
+automotive,Emergency Kit,emergency-kit,Roadside assistance kit,59.99,25.00,EMK-001,true

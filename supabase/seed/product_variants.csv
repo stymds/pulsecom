@@ -1,0 +1,127 @@
+product_slug,name,sku,price,stock_quantity,low_stock_threshold
+wireless-earbuds-pro,Black,WEP-001-BLK,79.99,45,10
+wireless-earbuds-pro,White,WEP-001-WHT,79.99,32,10
+wireless-earbuds-pro,Navy,WEP-001-NVY,84.99,18,10
+smart-watch-elite,Silver 40mm,SWE-001-S40,199.99,25,8
+smart-watch-elite,Black 40mm,SWE-001-B40,199.99,30,8
+smart-watch-elite,Silver 44mm,SWE-001-S44,229.99,15,8
+smart-watch-elite,Black 44mm,SWE-001-B44,229.99,22,8
+bluetooth-speaker,Black,BTS-001-BLK,49.99,60,15
+bluetooth-speaker,Blue,BTS-001-BLU,49.99,45,15
+bluetooth-speaker,Red,BTS-001-RED,49.99,35,15
+usb-c-hub,Space Gray,UCH-001-GRY,39.99,80,20
+usb-c-hub,Silver,UCH-001-SLV,39.99,65,20
+wireless-charging-pad,Black,WCP-001-BLK,29.99,100,25
+wireless-charging-pad,White,WCP-001-WHT,29.99,85,25
+premium-cotton-tee,White S,PCT-001-WS,34.99,40,10
+premium-cotton-tee,White M,PCT-001-WM,34.99,55,10
+premium-cotton-tee,White L,PCT-001-WL,34.99,45,10
+premium-cotton-tee,Black S,PCT-001-BS,34.99,35,10
+premium-cotton-tee,Black M,PCT-001-BM,34.99,60,10
+premium-cotton-tee,Black L,PCT-001-BL,34.99,50,10
+denim-jacket-classic,S,DJC-001-S,89.99,20,5
+denim-jacket-classic,M,DJC-001-M,89.99,28,5
+denim-jacket-classic,L,DJC-001-L,89.99,25,5
+denim-jacket-classic,XL,DJC-001-XL,89.99,15,5
+athletic-joggers,Gray S,AJG-001-GS,54.99,30,8
+athletic-joggers,Gray M,AJG-001-GM,54.99,45,8
+athletic-joggers,Gray L,AJG-001-GL,54.99,35,8
+athletic-joggers,Black S,AJG-001-BS,54.99,25,8
+athletic-joggers,Black M,AJG-001-BM,54.99,40,8
+athletic-joggers,Black L,AJG-001-BL,54.99,30,8
+wool-blend-sweater,Navy M,WBS-001-NM,74.99,18,5
+wool-blend-sweater,Navy L,WBS-001-NL,74.99,22,5
+wool-blend-sweater,Burgundy M,WBS-001-BM,74.99,15,5
+wool-blend-sweater,Burgundy L,WBS-001-BL,74.99,12,5
+leather-belt-premium,Brown 32,LBP-001-B32,44.99,25,8
+leather-belt-premium,Brown 34,LBP-001-B34,44.99,30,8
+leather-belt-premium,Brown 36,LBP-001-B36,44.99,20,8
+leather-belt-premium,Black 32,LBP-001-K32,44.99,22,8
+leather-belt-premium,Black 34,LBP-001-K34,44.99,28,8
+leather-belt-premium,Black 36,LBP-001-K36,44.99,18,8
+ceramic-plant-pot,White Small,CPP-001-WS,24.99,50,12
+ceramic-plant-pot,White Medium,CPP-001-WM,29.99,40,12
+ceramic-plant-pot,Terracotta Small,CPP-001-TS,24.99,35,12
+ceramic-plant-pot,Terracotta Medium,CPP-001-TM,29.99,28,12
+led-desk-lamp,White,LDL-001-WHT,59.99,40,10
+led-desk-lamp,Black,LDL-001-BLK,59.99,45,10
+throw-pillow-set,Gray,TPS-001-GRY,39.99,30,8
+throw-pillow-set,Navy,TPS-001-NVY,39.99,25,8
+throw-pillow-set,Cream,TPS-001-CRM,39.99,35,8
+wall-art-canvas,Abstract Blue,WAC-001-ABL,79.99,15,4
+wall-art-canvas,Abstract Gold,WAC-001-AGD,79.99,12,4
+wall-art-canvas,Landscape,WAC-001-LND,89.99,10,4
+scented-candle-set,Lavender,SCS-001-LAV,34.99,45,12
+scented-candle-set,Vanilla,SCS-001-VAN,34.99,50,12
+scented-candle-set,Ocean Breeze,SCS-001-OCN,34.99,38,12
+yoga-mat-pro,Purple,YMP-001-PRP,44.99,55,15
+yoga-mat-pro,Blue,YMP-001-BLU,44.99,48,15
+yoga-mat-pro,Black,YMP-001-BLK,44.99,60,15
+resistance-bands-set,Standard,RBS-001-STD,29.99,80,20
+resistance-bands-set,Heavy,RBS-001-HVY,34.99,65,20
+water-bottle-insulated,Silver,WBI-001-SLV,24.99,90,25
+water-bottle-insulated,Black,WBI-001-BLK,24.99,85,25
+water-bottle-insulated,Blue,WBI-001-BLU,24.99,70,25
+running-shoes-elite,Black 9,RSE-001-B9,129.99,12,4
+running-shoes-elite,Black 10,RSE-001-B10,129.99,15,4
+running-shoes-elite,Black 11,RSE-001-B11,129.99,10,4
+running-shoes-elite,White 9,RSE-001-W9,129.99,8,4
+running-shoes-elite,White 10,RSE-001-W10,129.99,14,4
+running-shoes-elite,White 11,RSE-001-W11,129.99,6,4
+camping-tent-4p,Green,CT4-001-GRN,199.99,18,5
+camping-tent-4p,Gray,CT4-001-GRY,199.99,15,5
+face-serum-vitamin-c,30ml,FSV-001-30,39.99,65,15
+face-serum-vitamin-c,50ml,FSV-001-50,54.99,45,15
+hair-care-set,Normal,HCS-001-NRM,29.99,55,15
+hair-care-set,Dry,HCS-001-DRY,29.99,48,15
+hair-care-set,Oily,HCS-001-OIL,29.99,42,15
+sunscreen-spf50,100ml,SSP-001-100,19.99,120,30
+sunscreen-spf50,200ml,SSP-001-200,34.99,80,20
+essential-oils-kit,Standard,EOK-001-STD,44.99,40,10
+essential-oils-kit,Premium,EOK-001-PRM,69.99,25,8
+electric-toothbrush,White,ETB-001-WHT,69.99,50,12
+electric-toothbrush,Black,ETB-001-BLK,69.99,45,12
+bestseller-novel,Hardcover,BSN-001-HC,24.99,75,20
+bestseller-novel,Paperback,BSN-001-PB,14.99,120,30
+cookbook-gourmet,Standard,CBG-001-STD,34.99,40,10
+vinyl-record-classic,Standard,VRC-001-STD,29.99,35,8
+e-reader-case,Black,ERC-001-BLK,19.99,60,15
+e-reader-case,Brown,ERC-001-BRN,19.99,45,15
+audiobook-subscription,Monthly,ABS-001-MTH,14.99,999,0
+board-game-strategy,Standard,BGS-001-STD,49.99,30,8
+building-blocks-set,Standard,BBS-001-STD,39.99,45,12
+building-blocks-set,Deluxe,BBS-001-DLX,59.99,25,8
+rc-car-racing,Red,RCR-001-RED,79.99,20,5
+rc-car-racing,Blue,RCR-001-BLU,79.99,18,5
+puzzle-1000pc,Landscape,PZL-001-LND,19.99,55,15
+puzzle-1000pc,City,PZL-001-CTY,19.99,48,15
+plush-toy-deluxe,Bear,PTD-001-BER,29.99,40,10
+plush-toy-deluxe,Bunny,PTD-001-BNY,29.99,35,10
+plush-toy-deluxe,Dog,PTD-001-DOG,29.99,42,10
+coffee-beans-premium,250g,CBP-001-250,24.99,70,18
+coffee-beans-premium,500g,CBP-001-500,44.99,50,15
+tea-collection-box,Classic,TCB-001-CLS,34.99,45,12
+tea-collection-box,Herbal,TCB-001-HRB,34.99,38,12
+chocolate-gift-set,Dark,CGS-001-DRK,44.99,30,8
+chocolate-gift-set,Milk,CGS-001-MLK,44.99,35,8
+chocolate-gift-set,Assorted,CGS-001-AST,49.99,28,8
+olive-oil-extra-virgin,500ml,OEV-001-500,29.99,60,15
+olive-oil-extra-virgin,1L,OEV-001-1L,49.99,40,10
+spice-rack-complete,Standard,SRC-001-STD,59.99,25,6
+notebook-premium,A5,NBP-001-A5,24.99,80,20
+notebook-premium,A4,NBP-001-A4,29.99,60,15
+pen-set-executive,Blue Ink,PSE-001-BLU,49.99,35,10
+pen-set-executive,Black Ink,PSE-001-BLK,49.99,40,10
+desk-organizer,Natural,DOG-001-NAT,34.99,45,12
+desk-organizer,Dark,DOG-001-DRK,34.99,38,12
+monitor-stand,Silver,MST-001-SLV,59.99,30,8
+monitor-stand,Black,MST-001-BLK,59.99,35,8
+ergonomic-mouse,White,EGM-001-WHT,44.99,50,12
+ergonomic-mouse,Black,EGM-001-BLK,44.99,55,12
+car-phone-mount,Standard,CPM-001-STD,19.99,100,25
+dash-cam-hd,Standard,DCH-001-STD,99.99,25,6
+car-vacuum-portable,Standard,CVP-001-STD,49.99,35,10
+seat-covers-set,Black,SCS-002-BLK,79.99,20,5
+seat-covers-set,Gray,SCS-002-GRY,79.99,18,5
+emergency-kit,Standard,EMK-001-STD,59.99,30,8
+emergency-kit,Premium,EMK-001-PRM,89.99,15,5

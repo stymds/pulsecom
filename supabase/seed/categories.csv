@@ -1,0 +1,11 @@
+name,slug,description,is_active
+Electronics,electronics,Gadgets and electronic devices,true
+Clothing,clothing,Apparel and fashion items,true
+Home & Garden,home-garden,Home decor and garden supplies,true
+Sports & Outdoors,sports-outdoors,Sports equipment and outdoor gear,true
+Beauty & Health,beauty-health,Beauty products and health items,true
+Books & Media,books-media,Books and digital media,true
+Toys & Games,toys-games,Toys and games for all ages,true
+Food & Beverages,food-beverages,Gourmet food and drinks,true
+Office Supplies,office-supplies,Office and stationery items,true
+Automotive,automotive,Car accessories and parts,true
